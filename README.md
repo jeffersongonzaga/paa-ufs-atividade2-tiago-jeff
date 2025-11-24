@@ -1,1 +1,5 @@
-# -paa-ufs-atividade2-tiago-jeff
+# Atividade Pontuada PAA - UFS 2025.2
+
+Alunos: Thiago Couto e Jefferson Gonzaga
+
+Gravação: 
