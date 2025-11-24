@@ -2,4 +2,4 @@
 
 Alunos: Thiago Couto e Jefferson Gonzaga
 
-Gravação: 
+Gravação: https://youtu.be/JxJkXgzfocs
